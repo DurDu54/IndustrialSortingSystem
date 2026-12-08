@@ -1,0 +1,25 @@
+# Generated PLC and .NET output
+build/
+**/[Bb]in/
+**/[Oo]bj/
+**/TestResults/
+**/coverage/
+*.trx
+*.log
+
+# Local editor and operating-system files
+.DS_Store
+**/.idea/
+**/.vs/
+*.user
+*.suo
+
+# Local credentials and machine-specific overrides
+.env
+.env.*
+!.env.example
+**/appsettings.Local.json
+**/appsettings.*.local.json
+*.pfx
+*.p12
+*.key

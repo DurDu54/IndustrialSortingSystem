@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk.Web"><PropertyGroup></PropertyGroup><ItemGroup><ProjectReference Include="../IndustrialSortingSystem.Application/IndustrialSortingSystem.Application.csproj" /><ProjectReference Include="../IndustrialSortingSystem.Infrastructure/IndustrialSortingSystem.Infrastructure.csproj" /></ItemGroup></Project>

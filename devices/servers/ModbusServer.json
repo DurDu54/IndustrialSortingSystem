@@ -1,0 +1,22 @@
+{
+  "name": "ModbusServer",
+  "protocol": "modbus-tcp",
+  "modbusSlaveConfig": {
+    "enabled": true,
+    "transports": [
+      "tcp"
+    ],
+    "networkInterface": "0.0.0.0",
+    "port": 502,
+    "bufferMapping": {
+      "coils": {
+        "qxBits": 8192,
+        "mxBits": 64
+      },
+      "holdingRegisters": {
+        "qwCount": 1024,
+        "mwCount": 1024
+      }
+    }
+  }
+}
